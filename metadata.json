@@ -1,0 +1,6 @@
+{
+  "name": "Projeto para Tua Casa",
+  "description": "Transformamos ideias em projetos prontos para construir — casas, remodelações e construção rápida na Matola, Moçambique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
